@@ -17,3 +17,7 @@ Thumbs.db
 /qa/*.wav
 /qa/progress.txt
 *.zip
+/audio/foley.wav
+/audio/Narration.wav
+/audio/original_score.wav
+/geo/relief.tif

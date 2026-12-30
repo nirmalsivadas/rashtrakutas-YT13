@@ -1,0 +1,1394 @@
+{
+  "levels": {
+    "voiceRms": -17.523,
+    "scoreRms": -25.597,
+    "effectsRms": -33.545,
+    "masterRms": -17.229,
+    "peak": 0.8049994465042365
+  },
+  "cues": [
+    {
+      "at": 0,
+      "sound": "Dantidurga",
+      "duration": 25.0,
+      "target": -30
+    },
+    {
+      "at": 0.1,
+      "sound": "Wind",
+      "duration": 3.45,
+      "target": -41
+    },
+    {
+      "at": 4.21,
+      "sound": "Standard raised",
+      "duration": 0.56,
+      "target": -33
+    },
+    {
+      "at": 4.29,
+      "sound": "Map reveal",
+      "duration": 0.54,
+      "target": -41
+    },
+    {
+      "at": 9.6,
+      "sound": "Hooves",
+      "duration": 0.28,
+      "target": -39
+    },
+    {
+      "at": 9.959999999999999,
+      "sound": "Hooves",
+      "duration": 0.28,
+      "target": -39
+    },
+    {
+      "at": 10.32,
+      "sound": "Hooves",
+      "duration": 0.28,
+      "target": -39
+    },
+    {
+      "at": 10.68,
+      "sound": "Hooves",
+      "duration": 0.28,
+      "target": -39
+    },
+    {
+      "at": 11.04,
+      "sound": "Hooves",
+      "duration": 0.28,
+      "target": -39
+    },
+    {
+      "at": 11.399999999999999,
+      "sound": "Hooves",
+      "duration": 0.28,
+      "target": -39
+    },
+    {
+      "at": 12.8,
+      "sound": "Wind",
+      "duration": 3.45,
+      "target": -41
+    },
+    {
+      "at": 13.723333333333334,
+      "sound": "Map reveal",
+      "duration": 0.54,
+      "target": -41
+    },
+    {
+      "at": 16.16,
+      "sound": "Standard raised",
+      "duration": 0.56,
+      "target": -33
+    },
+    {
+      "at": 20.99,
+      "sound": "Stone yard",
+      "duration": 0.28,
+      "target": -39
+    },
+    {
+      "at": 21.23,
+      "sound": "Temple chime",
+      "duration": 2.13,
+      "target": -39
+    },
+    {
+      "at": 21.65,
+      "sound": "Stone yard",
+      "duration": 0.28,
+      "target": -39
+    },
+    {
+      "at": 22.2,
+      "sound": "Stone yard",
+      "duration": 0.28,
+      "target": -39
+    },
+    {
+      "at": 22.98,
+      "sound": "Stone yard",
+      "duration": 0.28,
+      "target": -39
+    },
+    {
+      "at": 23.7,
+      "sound": "Stone yard",
+      "duration": 0.28,
+      "target": -39
+    },
+    {
+      "at": 23.85,
+      "sound": "Northern expedition",
+      "duration": 24.38,
+      "target": -28.5
+    },
+    {
+      "at": 25.3,
+      "sound": "Hooves",
+      "duration": 0.28,
+      "target": -39
+    },
+    {
+      "at": 25.6,
+      "sound": "Water",
+      "duration": 3.47,
+      "target": -39
+    },
+    {
+      "at": 25.66,
+      "sound": "Hooves",
+      "duration": 0.28,
+      "target": -39
+    },
+    {
+      "at": 26.02,
+      "sound": "Hooves",
+      "duration": 0.28,
+      "target": -39
+    },
+    {
+      "at": 26.1,
+      "sound": "Wind",
+      "duration": 3.45,
+      "target": -41
+    },
+    {
+      "at": 26.380000000000003,
+      "sound": "Hooves",
+      "duration": 0.28,
+      "target": -39
+    },
+    {
+      "at": 26.740000000000002,
+      "sound": "Hooves",
+      "duration": 0.28,
+      "target": -39
+    },
+    {
+      "at": 27.1,
+      "sound": "Hooves",
+      "duration": 0.28,
+      "target": -39
+    },
+    {
+      "at": 29.023333333333333,
+      "sound": "Map reveal",
+      "duration": 0.54,
+      "target": -41
+    },
+    {
+      "at": 29.363333333333333,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 29.593333333333334,
+      "sound": "Armour",
+      "duration": 0.26,
+      "target": -40
+    },
+    {
+      "at": 29.703333333333333,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 30.0,
+      "sound": "Distant battle",
+      "duration": 2.03,
+      "target": -39
+    },
+    {
+      "at": 30.043333333333333,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 30.383333333333333,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 30.723333333333333,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 30.813333333333333,
+      "sound": "Armour",
+      "duration": 0.26,
+      "target": -40
+    },
+    {
+      "at": 31.063333333333333,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 31.24,
+      "sound": "Frontier movement",
+      "duration": 0.78,
+      "target": -35
+    },
+    {
+      "at": 31.403333333333332,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 31.743333333333332,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 32.03333333333333,
+      "sound": "Armour",
+      "duration": 0.26,
+      "target": -40
+    },
+    {
+      "at": 32.08333333333333,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 32.42333333333333,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 32.763333333333335,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 34.1,
+      "sound": "Hooves",
+      "duration": 0.28,
+      "target": -39
+    },
+    {
+      "at": 34.46,
+      "sound": "Hooves",
+      "duration": 0.28,
+      "target": -39
+    },
+    {
+      "at": 34.82,
+      "sound": "Hooves",
+      "duration": 0.28,
+      "target": -39
+    },
+    {
+      "at": 35.18,
+      "sound": "Hooves",
+      "duration": 0.28,
+      "target": -39
+    },
+    {
+      "at": 35.54,
+      "sound": "Hooves",
+      "duration": 0.28,
+      "target": -39
+    },
+    {
+      "at": 35.9,
+      "sound": "Hooves",
+      "duration": 0.28,
+      "target": -39
+    },
+    {
+      "at": 37.25666666666667,
+      "sound": "Map reveal",
+      "duration": 0.54,
+      "target": -41
+    },
+    {
+      "at": 37.596666666666664,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 37.82666666666667,
+      "sound": "Armour",
+      "duration": 0.26,
+      "target": -40
+    },
+    {
+      "at": 37.85,
+      "sound": "Distant battle",
+      "duration": 2.03,
+      "target": -39
+    },
+    {
+      "at": 37.93666666666667,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 38.27666666666667,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 38.616666666666674,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 38.95666666666668,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 39.04666666666667,
+      "sound": "Armour",
+      "duration": 0.26,
+      "target": -40
+    },
+    {
+      "at": 39.14,
+      "sound": "Frontier movement",
+      "duration": 0.78,
+      "target": -35
+    },
+    {
+      "at": 39.29666666666668,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 39.636666666666684,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 39.97666666666669,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 39.98,
+      "sound": "Standard raised",
+      "duration": 0.56,
+      "target": -33
+    },
+    {
+      "at": 40.266666666666666,
+      "sound": "Armour",
+      "duration": 0.26,
+      "target": -40
+    },
+    {
+      "at": 40.31666666666669,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 40.656666666666695,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 40.9966666666667,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 43,
+      "sound": "Water",
+      "duration": 3.47,
+      "target": -39
+    },
+    {
+      "at": 45.9,
+      "sound": "Wind",
+      "duration": 3.45,
+      "target": -41
+    },
+    {
+      "at": 47,
+      "sound": "Kannauj",
+      "duration": 15.6,
+      "target": -30
+    },
+    {
+      "at": 47.49,
+      "sound": "Map reveal",
+      "duration": 0.54,
+      "target": -41
+    },
+    {
+      "at": 48.4,
+      "sound": "Water",
+      "duration": 3.1,
+      "target": -41
+    },
+    {
+      "at": 49.54,
+      "sound": "Frontier movement",
+      "duration": 0.78,
+      "target": -35
+    },
+    {
+      "at": 52.82333333333333,
+      "sound": "Map reveal",
+      "duration": 0.54,
+      "target": -41
+    },
+    {
+      "at": 53.16333333333333,
+      "sound": "Footsteps",
+      "duration": 0.265,
+      "target": -36
+    },
+    {
+      "at": 53.18,
+      "sound": "Distant battle",
+      "duration": 2.03,
+      "target": -39
+    },
+    {
+      "at": 53.39333333333333,
+      "sound": "Armour",
+      "duration": 0.26,
+      "target": -40
+    },
+    {
+      "at": 53.643333333333324,
+      "sound": "Footsteps",
+      "duration": 0.265,
+      "target": -36
+    },
+    {
+      "at": 54.120000000000005,
+      "sound": "Frontier movement",
+      "duration": 0.78,
+      "target": -35
+    },
+    {
+      "at": 54.12333333333332,
+      "sound": "Footsteps",
+      "duration": 0.265,
+      "target": -36
+    },
+    {
+      "at": 54.60333333333332,
+      "sound": "Footsteps",
+      "duration": 0.265,
+      "target": -36
+    },
+    {
+      "at": 54.61333333333333,
+      "sound": "Armour",
+      "duration": 0.26,
+      "target": -40
+    },
+    {
+      "at": 54.71,
+      "sound": "Standard raised",
+      "duration": 0.56,
+      "target": -33
+    },
+    {
+      "at": 55.083333333333314,
+      "sound": "Footsteps",
+      "duration": 0.265,
+      "target": -36
+    },
+    {
+      "at": 55.2,
+      "sound": "Water",
+      "duration": 3.1,
+      "target": -41
+    },
+    {
+      "at": 55.56333333333331,
+      "sound": "Footsteps",
+      "duration": 0.265,
+      "target": -36
+    },
+    {
+      "at": 55.83333333333333,
+      "sound": "Armour",
+      "duration": 0.26,
+      "target": -40
+    },
+    {
+      "at": 56.04333333333331,
+      "sound": "Footsteps",
+      "duration": 0.265,
+      "target": -36
+    },
+    {
+      "at": 61.4,
+      "sound": "Southern power",
+      "duration": 15.8,
+      "target": -29
+    },
+    {
+      "at": 61.82333333333333,
+      "sound": "Map reveal",
+      "duration": 0.54,
+      "target": -41
+    },
+    {
+      "at": 62.16333333333333,
+      "sound": "Footsteps",
+      "duration": 0.265,
+      "target": -36
+    },
+    {
+      "at": 62.39333333333333,
+      "sound": "Armour",
+      "duration": 0.26,
+      "target": -40
+    },
+    {
+      "at": 62.643333333333324,
+      "sound": "Footsteps",
+      "duration": 0.265,
+      "target": -36
+    },
+    {
+      "at": 63.12333333333332,
+      "sound": "Footsteps",
+      "duration": 0.265,
+      "target": -36
+    },
+    {
+      "at": 63.60333333333332,
+      "sound": "Footsteps",
+      "duration": 0.265,
+      "target": -36
+    },
+    {
+      "at": 63.61333333333333,
+      "sound": "Armour",
+      "duration": 0.26,
+      "target": -40
+    },
+    {
+      "at": 64.08333333333331,
+      "sound": "Footsteps",
+      "duration": 0.265,
+      "target": -36
+    },
+    {
+      "at": 64.5633333333333,
+      "sound": "Footsteps",
+      "duration": 0.265,
+      "target": -36
+    },
+    {
+      "at": 64.83333333333333,
+      "sound": "Armour",
+      "duration": 0.26,
+      "target": -40
+    },
+    {
+      "at": 65.04333333333331,
+      "sound": "Footsteps",
+      "duration": 0.265,
+      "target": -36
+    },
+    {
+      "at": 65.52333333333331,
+      "sound": "Footsteps",
+      "duration": 0.265,
+      "target": -36
+    },
+    {
+      "at": 66.0033333333333,
+      "sound": "Footsteps",
+      "duration": 0.265,
+      "target": -36
+    },
+    {
+      "at": 66.05333333333333,
+      "sound": "Armour",
+      "duration": 0.26,
+      "target": -40
+    },
+    {
+      "at": 66.48333333333329,
+      "sound": "Footsteps",
+      "duration": 0.265,
+      "target": -36
+    },
+    {
+      "at": 67.92333333333333,
+      "sound": "Map reveal",
+      "duration": 0.54,
+      "target": -41
+    },
+    {
+      "at": 68.26333333333334,
+      "sound": "Footsteps",
+      "duration": 0.265,
+      "target": -36
+    },
+    {
+      "at": 68.49333333333333,
+      "sound": "Armour",
+      "duration": 0.26,
+      "target": -40
+    },
+    {
+      "at": 68.74333333333334,
+      "sound": "Footsteps",
+      "duration": 0.265,
+      "target": -36
+    },
+    {
+      "at": 69.22333333333334,
+      "sound": "Footsteps",
+      "duration": 0.265,
+      "target": -36
+    },
+    {
+      "at": 69.5,
+      "sound": "Wind",
+      "duration": 3.45,
+      "target": -41
+    },
+    {
+      "at": 69.70333333333335,
+      "sound": "Footsteps",
+      "duration": 0.265,
+      "target": -36
+    },
+    {
+      "at": 69.71333333333332,
+      "sound": "Armour",
+      "duration": 0.26,
+      "target": -40
+    },
+    {
+      "at": 70.18333333333335,
+      "sound": "Footsteps",
+      "duration": 0.265,
+      "target": -36
+    },
+    {
+      "at": 70.66333333333336,
+      "sound": "Footsteps",
+      "duration": 0.265,
+      "target": -36
+    },
+    {
+      "at": 70.93333333333332,
+      "sound": "Armour",
+      "duration": 0.26,
+      "target": -40
+    },
+    {
+      "at": 71.14333333333336,
+      "sound": "Footsteps",
+      "duration": 0.265,
+      "target": -36
+    },
+    {
+      "at": 71.19,
+      "sound": "Frontier movement",
+      "duration": 0.78,
+      "target": -35
+    },
+    {
+      "at": 71.62333333333336,
+      "sound": "Footsteps",
+      "duration": 0.265,
+      "target": -36
+    },
+    {
+      "at": 72.10333333333337,
+      "sound": "Footsteps",
+      "duration": 0.265,
+      "target": -36
+    },
+    {
+      "at": 72.15333333333332,
+      "sound": "Armour",
+      "duration": 0.26,
+      "target": -40
+    },
+    {
+      "at": 72.58333333333337,
+      "sound": "Footsteps",
+      "duration": 0.265,
+      "target": -36
+    },
+    {
+      "at": 73.06333333333338,
+      "sound": "Footsteps",
+      "duration": 0.265,
+      "target": -36
+    },
+    {
+      "at": 73.37333333333332,
+      "sound": "Armour",
+      "duration": 0.26,
+      "target": -40
+    },
+    {
+      "at": 73.54333333333338,
+      "sound": "Footsteps",
+      "duration": 0.265,
+      "target": -36
+    },
+    {
+      "at": 74.02333333333338,
+      "sound": "Footsteps",
+      "duration": 0.265,
+      "target": -36
+    },
+    {
+      "at": 74.59333333333332,
+      "sound": "Armour",
+      "duration": 0.26,
+      "target": -40
+    },
+    {
+      "at": 75.9,
+      "sound": "Manyakheta",
+      "duration": 20.4,
+      "target": -32
+    },
+    {
+      "at": 80.49,
+      "sound": "Map reveal",
+      "duration": 0.54,
+      "target": -41
+    },
+    {
+      "at": 80.58,
+      "sound": "Temple chime",
+      "duration": 2.13,
+      "target": -39
+    },
+    {
+      "at": 81.6,
+      "sound": "Water",
+      "duration": 3.47,
+      "target": -39
+    },
+    {
+      "at": 88.84,
+      "sound": "Temple chime",
+      "duration": 2.13,
+      "target": -39
+    },
+    {
+      "at": 95,
+      "sound": "Poetics",
+      "duration": 11.8,
+      "target": -32
+    },
+    {
+      "at": 100.2,
+      "sound": "Temple chime",
+      "duration": 2.13,
+      "target": -39
+    },
+    {
+      "at": 104.72333333333333,
+      "sound": "Map reveal",
+      "duration": 0.54,
+      "target": -41
+    },
+    {
+      "at": 105.55,
+      "sound": "Ports",
+      "duration": 21.95,
+      "target": -31
+    },
+    {
+      "at": 107.7,
+      "sound": "Water",
+      "duration": 3.1,
+      "target": -41
+    },
+    {
+      "at": 109.72,
+      "sound": "Market",
+      "duration": 3.58,
+      "target": -38
+    },
+    {
+      "at": 110.1,
+      "sound": "Water",
+      "duration": 3.47,
+      "target": -39
+    },
+    {
+      "at": 113.75666666666666,
+      "sound": "Map reveal",
+      "duration": 0.54,
+      "target": -41
+    },
+    {
+      "at": 113.9,
+      "sound": "Water",
+      "duration": 3.47,
+      "target": -39
+    },
+    {
+      "at": 115.8,
+      "sound": "Water",
+      "duration": 3.1,
+      "target": -41
+    },
+    {
+      "at": 117.4,
+      "sound": "Water",
+      "duration": 3.47,
+      "target": -39
+    },
+    {
+      "at": 121.65,
+      "sound": "Harbour",
+      "duration": 3.6,
+      "target": -42
+    },
+    {
+      "at": 122.5,
+      "sound": "Water",
+      "duration": 3.47,
+      "target": -39
+    },
+    {
+      "at": 126.35,
+      "sound": "Indra III",
+      "duration": 9.47,
+      "target": -29
+    },
+    {
+      "at": 126.45666666666666,
+      "sound": "Map reveal",
+      "duration": 0.54,
+      "target": -41
+    },
+    {
+      "at": 126.79666666666667,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 127.02666666666666,
+      "sound": "Armour",
+      "duration": 0.26,
+      "target": -40
+    },
+    {
+      "at": 127.13666666666667,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 127.47666666666667,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 127.81666666666668,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 127.89,
+      "sound": "Distant battle",
+      "duration": 2.03,
+      "target": -39
+    },
+    {
+      "at": 128.1566666666667,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 128.24666666666667,
+      "sound": "Armour",
+      "duration": 0.26,
+      "target": -40
+    },
+    {
+      "at": 128.41,
+      "sound": "Distant battle",
+      "duration": 2.2,
+      "target": -38
+    },
+    {
+      "at": 128.49666666666667,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 128.8366666666667,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 129.17666666666668,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 129.29000000000002,
+      "sound": "Frontier movement",
+      "duration": 0.78,
+      "target": -35
+    },
+    {
+      "at": 129.4666666666667,
+      "sound": "Armour",
+      "duration": 0.26,
+      "target": -40
+    },
+    {
+      "at": 129.5166666666667,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 129.85666666666668,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 130.07554166666665,
+      "sound": "Blade contact",
+      "duration": 0.445,
+      "target": -24,
+      "peak": 130.1
+    },
+    {
+      "at": 130.09199999999998,
+      "sound": "Shield",
+      "duration": 0.46,
+      "target": -32
+    },
+    {
+      "at": 130.123,
+      "sound": "Metallic ring",
+      "duration": 0.9,
+      "target": -34
+    },
+    {
+      "at": 130.16,
+      "sound": "Standard raised",
+      "duration": 0.56,
+      "target": -33
+    },
+    {
+      "at": 130.19666666666672,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 130.5366666666667,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 130.6866666666667,
+      "sound": "Armour",
+      "duration": 0.26,
+      "target": -40
+    },
+    {
+      "at": 131.75,
+      "sound": "Hooves",
+      "duration": 0.28,
+      "target": -39
+    },
+    {
+      "at": 132.11,
+      "sound": "Hooves",
+      "duration": 0.28,
+      "target": -39
+    },
+    {
+      "at": 132.47,
+      "sound": "Hooves",
+      "duration": 0.28,
+      "target": -39
+    },
+    {
+      "at": 132.83,
+      "sound": "Hooves",
+      "duration": 0.28,
+      "target": -39
+    },
+    {
+      "at": 133.19,
+      "sound": "Hooves",
+      "duration": 0.28,
+      "target": -39
+    },
+    {
+      "at": 133.55,
+      "sound": "Hooves",
+      "duration": 0.28,
+      "target": -39
+    },
+    {
+      "at": 134.61,
+      "sound": "Takkolam",
+      "duration": 16.82,
+      "target": -27.5
+    },
+    {
+      "at": 134.95666666666665,
+      "sound": "Map reveal",
+      "duration": 0.54,
+      "target": -41
+    },
+    {
+      "at": 135.29666666666665,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 135.52666666666667,
+      "sound": "Armour",
+      "duration": 0.26,
+      "target": -40
+    },
+    {
+      "at": 135.63666666666666,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 135.97666666666666,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 136.03,
+      "sound": "Distant battle",
+      "duration": 2.03,
+      "target": -39
+    },
+    {
+      "at": 136.31666666666666,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 136.65666666666667,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 136.74666666666667,
+      "sound": "Armour",
+      "duration": 0.26,
+      "target": -40
+    },
+    {
+      "at": 136.99666666666667,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 137.33666666666667,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 137.67666666666668,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 137.71,
+      "sound": "Distant battle",
+      "duration": 2.2,
+      "target": -38
+    },
+    {
+      "at": 137.96666666666667,
+      "sound": "Armour",
+      "duration": 0.26,
+      "target": -40
+    },
+    {
+      "at": 138.01666666666668,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 138.35666666666668,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 138.6966666666667,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 139.37554166666666,
+      "sound": "Blade contact",
+      "duration": 0.445,
+      "target": -24,
+      "peak": 139.4
+    },
+    {
+      "at": 139.392,
+      "sound": "Shield",
+      "duration": 0.46,
+      "target": -32
+    },
+    {
+      "at": 139.423,
+      "sound": "Metallic ring",
+      "duration": 0.9,
+      "target": -34
+    },
+    {
+      "at": 143.55666666666664,
+      "sound": "Map reveal",
+      "duration": 0.54,
+      "target": -41
+    },
+    {
+      "at": 145.52,
+      "sound": "Frontier movement",
+      "duration": 0.78,
+      "target": -35
+    },
+    {
+      "at": 145.85,
+      "sound": "Standard raised",
+      "duration": 0.56,
+      "target": -33
+    },
+    {
+      "at": 150.13,
+      "sound": "Sack",
+      "duration": 18.49,
+      "target": -30
+    },
+    {
+      "at": 151.1,
+      "sound": "Wind",
+      "duration": 3.45,
+      "target": -41
+    },
+    {
+      "at": 157.72333333333333,
+      "sound": "Map reveal",
+      "duration": 0.54,
+      "target": -41
+    },
+    {
+      "at": 158.01000000000002,
+      "sound": "Distant battle",
+      "duration": 2.2,
+      "target": -38
+    },
+    {
+      "at": 158.06333333333333,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 158.21,
+      "sound": "Distant battle",
+      "duration": 2.03,
+      "target": -39
+    },
+    {
+      "at": 158.29333333333335,
+      "sound": "Armour",
+      "duration": 0.26,
+      "target": -40
+    },
+    {
+      "at": 158.40333333333334,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 158.74333333333334,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 159.08333333333334,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 159.42333333333335,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 159.51333333333335,
+      "sound": "Armour",
+      "duration": 0.26,
+      "target": -40
+    },
+    {
+      "at": 159.67554166666667,
+      "sound": "Blade contact",
+      "duration": 0.445,
+      "target": -24,
+      "peak": 159.70000000000002
+    },
+    {
+      "at": 159.692,
+      "sound": "Shield",
+      "duration": 0.46,
+      "target": -32
+    },
+    {
+      "at": 159.72,
+      "sound": "City falls",
+      "duration": 1.48,
+      "target": -32
+    },
+    {
+      "at": 159.723,
+      "sound": "Metallic ring",
+      "duration": 0.9,
+      "target": -34
+    },
+    {
+      "at": 159.76333333333335,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 160.10333333333335,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 160.44333333333336,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 160.73333333333335,
+      "sound": "Armour",
+      "duration": 0.26,
+      "target": -40
+    },
+    {
+      "at": 160.78333333333336,
+      "sound": "Hooves",
+      "duration": 0.265,
+      "target": -37
+    },
+    {
+      "at": 164.3,
+      "sound": "Wind",
+      "duration": 3.45,
+      "target": -41
+    },
+    {
+      "at": 165.25666666666666,
+      "sound": "Map reveal",
+      "duration": 0.54,
+      "target": -41
+    },
+    {
+      "at": 165.98000000000002,
+      "sound": "Frontier movement",
+      "duration": 0.78,
+      "target": -35
+    },
+    {
+      "at": 167.28,
+      "sound": "Legacy",
+      "duration": 11.52,
+      "target": -31
+    },
+    {
+      "at": 167.37,
+      "sound": "Standard raised",
+      "duration": 0.56,
+      "target": -33
+    },
+    {
+      "at": 170.14,
+      "sound": "Temple chime",
+      "duration": 2.13,
+      "target": -39
+    },
+    {
+      "at": 171.4,
+      "sound": "Water",
+      "duration": 3.1,
+      "target": -41
+    },
+    {
+      "at": 174.1,
+      "sound": "Water",
+      "duration": 3.47,
+      "target": -39
+    }
+  ]
+}

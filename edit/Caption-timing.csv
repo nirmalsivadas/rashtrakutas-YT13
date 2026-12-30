@@ -1,0 +1,100 @@
+﻿Cue,Frame in,Frame out exclusive,Start seconds,End seconds,Narration,Caption breaks,Picture IDs,Display
+1,0,86,0.0,1.42729,The Rashtrakutas:,The Rashtrakutas:,P01,Opening title
+2,86,264,1.42729,4.39956,The Empire That Challenged North and South India.,The Empire That Challenged / North and South India.,P01,Opening title
+3,264,372,4.39956,6.19229,"In 753 CE,","In 753 CE,",M02,Lower captions
+4,372,456,6.19229,7.607,a powerful Deccan feudatory,a powerful Deccan feudatory,M02,Lower captions
+5,456,576,7.607,9.58987,overturned its former masters.,overturned its former masters.,M02,Lower captions
+6,576,632,9.58987,10.53937,"Dantidurga,","Dantidurga,",P02,Lower captions
+7,632,758,10.53937,12.61688,"once subordinate to the Badami Chalukyas,","once subordinate / to the Badami Chalukyas,",P02,Lower captions
+8,758,868,12.61688,14.453,defeated Kirtivarman the Second,defeated Kirtivarman the Second,P02 + M04,Lower captions
+9,868,1000,14.453,16.659,and established Rashtrakuta supremacy.,and established / Rashtrakuta supremacy.,M04,Lower captions
+10,1000,1116,16.659,18.61444,"His successor, Krishna the First,","His successor, Krishna the First,",M04 + P03,Lower captions
+11,1116,1216,18.61444,20.28148,completed the Chalukya overthrow,completed the / Chalukya overthrow,P03,Lower captions
+12,1216,1302,20.28148,21.70102,and commissioned Ellora’s monumental,and commissioned / Ellora’s monumental,P03 + P04,Lower captions
+13,1302,1388,21.70102,23.13221,"Kailasa temple,","Kailasa temple,",P04,Lower captions
+14,1388,1492,23.13221,24.87952,carved from a single rock.,carved from a single rock.,P04,Lower captions
+15,1492,1630,24.87952,27.15498,The Rashtrakutas soon looked north.,The Rashtrakutas / soon looked north.,P04 + P05,Lower captions
+16,1630,1722,27.15498,28.68587,"Under Dhruva Dharavarsha,","Under Dhruva Dharavarsha,",P05,Lower captions
+17,1722,1786,28.68587,29.78079,their armies defeated,their armies defeated,P05 + M06,Lower captions
+18,1786,1900,29.78079,31.68212,Gurjara-Pratihara ruler Vatsaraja,Gurjara-Pratihara ruler Vatsaraja,M06,Lower captions
+19,1900,2036,31.68212,33.9446,and challenged Pala king Dharmapala.,and challenged Pala / king Dharmapala.,M06,Lower captions
+20,2036,2122,33.9446,35.3546,His son Govinda the Third,His son Govinda the Third,P06,Lower captions
+21,2122,2206,35.3546,36.77254,"campaigned farther north,","campaigned farther north,",P06,Lower captions
+22,2206,2310,36.77254,38.48946,crushing Nagabhata the Second,crushing Nagabhata the Second,P06 + M07,Lower captions
+23,2310,2402,38.48946,40.03096,and receiving the submission of,and receiving the submission of,M07,Lower captions
+24,2402,2534,40.03096,42.24898,Dharmapala and Kannauj’s ruler Chakrayudha.,Dharmapala and Kannauj’s / ruler Chakrayudha.,M07,Lower captions
+25,2534,2682,42.24898,44.69819,"Yet these were spectacular expeditions,","Yet these were / spectacular expeditions,",M07 + P07,Lower captions
+26,2682,2766,44.69819,46.09999,not lasting Rashtrakuta rule,not lasting Rashtrakuta rule,P07,Lower captions
+27,2766,2856,46.09999,47.5921,over the Gangetic plain.,over the Gangetic plain.,P07,Lower captions
+28,2856,3010,47.5921,50.15873,This formed the famous Tripartite Struggle:,This formed the famous / Tripartite Struggle:,M10,Lower captions
+29,3010,3184,50.15873,53.08308,"Rashtrakutas, Gurjara-Pratiharas and Palas","Rashtrakutas, / Gurjara-Pratiharas and Palas",M10 + M11,Lower captions
+30,3184,3282,53.08308,54.7104,"competing for Kannauj,","competing for Kannauj,",M11,Lower captions
+31,3282,3454,54.7104,57.5595,while control of strategic Malwa was also crucial.,while control of strategic / Malwa was also crucial.,M11,Lower captions
+32,3454,3570,57.5595,59.51602,Local rulers of Kannauj mattered too;,Local rulers of Kannauj / mattered too;,P08,Lower captions
+33,3570,3716,59.51602,61.94685,it was not one continuous three-sided war.,it was not one continuous / three-sided war.,P08,Lower captions
+34,3716,3836,61.94685,63.94761,"In the south, the Rashtrakutas fought the","In the south, / the Rashtrakutas fought the",M12,Lower captions
+35,3836,3932,63.94761,65.53475,"Eastern Chalukyas of Vengi,","Eastern Chalukyas of Vengi,",M12,Lower captions
+36,3932,4082,65.53475,68.02273,the Western Gangas and the Pallavas.,the Western Gangas / and the Pallavas.,M12,Lower captions
+37,4082,4164,68.02273,69.41325,"Under Govinda the Third,","Under Govinda the Third,",M13,Lower captions
+38,4164,4234,69.41325,70.57572,their sphere of power reached,their sphere of power reached,M13,Lower captions
+39,4234,4300,70.57572,71.67034,from the northern plains,from the northern plains,M13,Lower captions
+40,4300,4444,71.67034,74.06477,"through Malwa and Gujarat to the deep south,","through Malwa and Gujarat / to the deep south,",M13,Lower captions
+41,4444,4586,74.06477,76.42937,though not every region was directly annexed.,though not every region / was directly annexed.,M13,Lower captions
+42,4586,4728,76.42937,78.78952,Then came Amoghavarsha the First.,Then came / Amoghavarsha the First.,P09,Lower captions
+43,4728,4836,78.78952,80.5899,"Ruling for more than six decades,","Ruling for more than six decades,",P09,Lower captions
+44,4836,4916,80.5899,81.92719,"he made Manyakheta,","he made Manyakheta,",M14,Lower captions
+45,4916,5028,81.92719,83.78706,"modern Malkhed, his capital.","modern Malkhed, his capital.",M14,Lower captions
+46,5028,5126,83.78706,85.43604,He preferred diplomacy when possible,He preferred diplomacy / when possible,M14 + P10,Lower captions
+47,5126,5202,85.43604,86.71479,"and patronised Jain,","and patronised Jain,",P10,Lower captions
+48,5202,5320,86.71479,88.67958,Hindu and Buddhist traditions.,Hindu and Buddhist traditions.,P10,Lower captions
+49,5320,5404,88.67958,90.07644,His court helped Kannada and,His court helped Kannada and,P11,Lower captions
+50,5404,5496,90.07644,91.58904,Sanskrit learning flourish.,Sanskrit learning flourish.,P11,Lower captions
+51,5496,5694,91.58904,94.88506,His Kavirajamarga became a landmark of Kannada poetics;,His Kavirajamarga became / a landmark of Kannada poetics;,P11,Lower captions
+52,5694,5832,94.88506,97.18675,Mahaviracharya’s Ganitasarasangraha,Mahaviracharya’s / Ganitasarasangraha,P12,Lower captions
+53,5832,5916,97.18675,98.59254,advanced mathematics.,advanced mathematics.,P12,Lower captions
+54,5916,6032,98.59254,100.54321,"Jain authors such as Jinasena,","Jain authors such as Jinasena,",P13,Lower captions
+55,6032,6156,100.54321,102.59724,and poets including Pampa and Ponna,and poets including / Pampa and Ponna,P13,Lower captions
+56,6156,6260,102.59724,104.34181,"in Rashtrakuta-affiliated courts,","in Rashtrakuta-affiliated courts,",P13,Lower captions
+57,6260,6338,104.34181,105.6179,enriched the age.,enriched the age.,P13 + M19,Lower captions
+58,6338,6412,105.6179,106.86607,Agriculture and land revenue,Agriculture and land revenue,M19,Lower captions
+59,6412,6498,106.86607,108.29788,sustained the empire.,sustained the empire.,M19,Lower captions
+60,6498,6602,108.29788,110.04323,Merchant guilds connected inland towns,Merchant guilds / connected inland towns,M19,Lower captions
+61,6602,6682,110.04323,111.36767,with western ports.,with western ports.,P14,Lower captions
+62,6682,6776,111.36767,112.93819,"Cotton and silk textiles,","Cotton and silk textiles,",P14,Lower captions
+63,6776,6850,112.93819,114.183,jewellery and ivory,jewellery and ivory,P14 + M20,Lower captions
+64,6850,6940,114.183,115.66431,"moved through overseas trade,","moved through overseas trade,",M20,Lower captions
+65,6940,7054,115.66431,117.5521,while Arabian horses were imported.,while Arabian horses / were imported.,M20,Lower captions
+66,7054,7170,117.5521,119.50788,Agricultural villages supplied the revenue,Agricultural villages / supplied the revenue,M20 + P15,Lower captions
+67,7170,7322,119.50788,122.0399,supporting the empire's cities and institutions.,supporting the empire's / cities and institutions.,P15,Lower captions
+68,7322,7414,122.0399,123.57857,The Arab traveller Sulaiman,The Arab traveller Sulaiman,P16,Lower captions
+69,7414,7488,123.57857,124.80603,described the Rashtrakuta ruler,described the Rashtrakuta ruler,P16,Lower captions
+70,7488,7616,124.80603,126.94944,among the great powers of his age.,among the great powers of his age.,P16 + M23,Lower captions
+71,7616,7688,126.94944,128.12127,"In 916,","In 916,",M23,Lower captions
+72,7688,7808,128.12127,130.12479,"Indra the Third captured Kannauj,","Indra the Third captured Kannauj,",M23,Lower captions
+73,7808,7900,130.12479,131.67406,reviving northern ambitions.,reviving northern ambitions.,M23,Lower captions
+74,7900,7980,131.67406,133.01326,Then Krishna the Third,Then Krishna the Third,M23 + P17,Lower captions
+75,7980,8104,133.01326,135.05048,became the last great emperor.,became the last great emperor.,P17,Lower captions
+76,8104,8180,135.05048,136.33021,"In 949,","In 949,",M25,Lower captions
+77,8180,8278,136.33021,137.95837,"with Western Ganga allies,","with Western Ganga allies,",M25,Lower captions
+78,8278,8414,137.95837,140.23129,he defeated the Cholas at Takkolam.,he defeated the Cholas / at Takkolam.,M25,Lower captions
+79,8414,8570,140.23129,142.84977,"The Chola crown prince Rajaditya was killed,","The Chola crown prince / Rajaditya was killed,",P18,Lower captions
+80,8570,8644,142.84977,144.06514,and Rashtrakuta authority,and Rashtrakuta authority,P18 + M26,Lower captions
+81,8644,8766,144.06514,146.11329,"spread across northern Tamil country,","spread across northern / Tamil country,",M26,Lower captions
+82,8766,8876,146.11329,147.94612,"reaching towards Kanchi and,","reaching towards Kanchi and,",M26,Lower captions
+83,8876,8950,147.94612,149.17448,"according to royal claims,","according to royal claims,",M26,Lower captions
+84,8950,9044,149.17448,150.74042,as far as Rameswaram.,as far as Rameswaram.,M26,Lower captions
+85,9044,9226,150.74042,153.7646,But expansion could not guarantee stability.,But expansion could / not guarantee stability.,P19,Lower captions
+86,9226,9386,153.7646,156.42527,"After Krishna’s death, rivals advanced.","After Krishna’s death, / rivals advanced.",P19 + P20,Lower captions
+87,9386,9464,156.42527,157.73123,"In 972,","In 972,",P20,Lower captions
+88,9464,9628,157.73123,160.45542,Paramara ruler Siyaka sacked Manyakheta.,Paramara ruler Siyaka / sacked Manyakheta.,P20 + M29,Lower captions
+89,9628,9708,160.45542,161.80669,"In 973,","In 973,",M29,Lower captions
+90,9708,9780,161.80669,162.98741,Tailapa the Second,Tailapa the Second,P21,Lower captions
+91,9780,9872,162.98741,164.53975,overthrew Karka the Second,overthrew Karka the Second,P21,Lower captions
+92,9872,10028,164.53975,167.14175,and founded the Western Chalukya power of Kalyani.,and founded the Western / Chalukya power of Kalyani.,P21 + M30,Lower captions
+93,10082,10212,168.0235,170.19248,"The Rashtrakuta empire had fallen,","The Rashtrakuta / empire had fallen,",M30,Lower captions
+94,10212,10284,170.19248,171.40499,but its legacy endured,but its legacy endured,P22,Lower captions
+95,10284,10380,171.40499,173.00908,"in Ellora’s Kailasa,","in Ellora’s Kailasa,",P22,Lower captions
+96,10380,10446,173.00908,174.11142,"Jain monuments,","Jain monuments,",P22,Lower captions
+97,10446,10512,174.11142,175.20858,"Kannada literature,","Kannada literature,",P23,Lower captions
+98,10512,10602,175.20858,176.68381,"mathematics, trade","mathematics, trade",P23,Lower captions
+99,10602,10728,176.68381,178.8,and the political history of the Deccan.,and the political / history of the Deccan.,P23,Lower captions

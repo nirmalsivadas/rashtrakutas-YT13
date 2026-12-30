@@ -1,0 +1,119 @@
+[Script Info]
+
+ScriptType: v4.00+
+
+PlayResX: 1080
+
+PlayResY: 1920
+
+WrapStyle: 2
+
+[V4+ Styles]
+
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+
+Style: Narrator,Calibri,65,&H00EDFAFF,&H00FFFFFF,&H0019120B,&HAA000000,-1,0,0,0,100,100,0,0,1,2,2,5,58,78,0,1
+
+[Events]
+
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 0,0:00:00.00,0:00:01.43,Narrator,,0,0,0,,{\pos(526,1575)}The Rashtrakutas:
+Dialogue: 0,0:00:01.43,0:00:04.40,Narrator,,0,0,0,,{\pos(526,1575)}The Empire That Challenged\NNorth and South India.
+Dialogue: 0,0:00:04.40,0:00:06.19,Narrator,,0,0,0,,{\pos(526,1575)}In 753 CE,
+Dialogue: 0,0:00:06.19,0:00:07.61,Narrator,,0,0,0,,{\pos(526,1575)}a powerful Deccan feudatory
+Dialogue: 0,0:00:07.61,0:00:09.59,Narrator,,0,0,0,,{\pos(526,1575)}overturned its former masters.
+Dialogue: 0,0:00:09.59,0:00:10.54,Narrator,,0,0,0,,{\pos(526,1575)}Dantidurga,
+Dialogue: 0,0:00:10.54,0:00:12.62,Narrator,,0,0,0,,{\pos(526,1575)}once subordinate to\Nthe Badami Chalukyas,
+Dialogue: 0,0:00:12.62,0:00:14.45,Narrator,,0,0,0,,{\pos(526,1575)}defeated Kirtivarman the Second
+Dialogue: 0,0:00:14.45,0:00:16.66,Narrator,,0,0,0,,{\pos(526,1575)}and established\NRashtrakuta supremacy.
+Dialogue: 0,0:00:16.66,0:00:18.61,Narrator,,0,0,0,,{\pos(526,1575)}His successor, Krishna the First,
+Dialogue: 0,0:00:18.61,0:00:20.28,Narrator,,0,0,0,,{\pos(526,1575)}completed the Chalukya overthrow
+Dialogue: 0,0:00:20.28,0:00:21.70,Narrator,,0,0,0,,{\pos(526,1575)}and commissioned\NEllora’s monumental
+Dialogue: 0,0:00:21.70,0:00:23.13,Narrator,,0,0,0,,{\pos(526,1575)}Kailasa temple,
+Dialogue: 0,0:00:23.13,0:00:24.88,Narrator,,0,0,0,,{\pos(526,1575)}carved from a single rock.
+Dialogue: 0,0:00:24.88,0:00:27.15,Narrator,,0,0,0,,{\pos(526,1575)}The Rashtrakutas soon looked north.
+Dialogue: 0,0:00:27.15,0:00:28.69,Narrator,,0,0,0,,{\pos(526,1575)}Under Dhruva Dharavarsha,
+Dialogue: 0,0:00:28.69,0:00:29.78,Narrator,,0,0,0,,{\pos(526,1575)}their armies defeated
+Dialogue: 0,0:00:29.78,0:00:31.68,Narrator,,0,0,0,,{\pos(526,1575)}Gurjara-Pratihara ruler Vatsaraja
+Dialogue: 0,0:00:31.68,0:00:33.94,Narrator,,0,0,0,,{\pos(526,1575)}and challenged Pala king Dharmapala.
+Dialogue: 0,0:00:33.94,0:00:35.35,Narrator,,0,0,0,,{\pos(526,1575)}His son Govinda the Third
+Dialogue: 0,0:00:35.35,0:00:36.77,Narrator,,0,0,0,,{\pos(526,1575)}campaigned farther north,
+Dialogue: 0,0:00:36.77,0:00:38.49,Narrator,,0,0,0,,{\pos(526,1575)}crushing Nagabhata the Second
+Dialogue: 0,0:00:38.49,0:00:40.03,Narrator,,0,0,0,,{\pos(526,1575)}and receiving the submission of
+Dialogue: 0,0:00:40.03,0:00:42.25,Narrator,,0,0,0,,{\pos(526,1575)}Dharmapala and Kannauj’s\Nruler Chakrayudha.
+Dialogue: 0,0:00:42.25,0:00:44.70,Narrator,,0,0,0,,{\pos(526,1575)}Yet these were\Nspectacular expeditions,
+Dialogue: 0,0:00:44.70,0:00:46.10,Narrator,,0,0,0,,{\pos(526,1575)}not lasting Rashtrakuta rule
+Dialogue: 0,0:00:46.10,0:00:47.59,Narrator,,0,0,0,,{\pos(526,1575)}over the Gangetic plain.
+Dialogue: 0,0:00:47.59,0:00:50.16,Narrator,,0,0,0,,{\pos(526,1575)}This formed the famous\NTripartite Struggle:
+Dialogue: 0,0:00:50.16,0:00:53.08,Narrator,,0,0,0,,{\pos(526,1575)}Rashtrakutas,\NGurjara-Pratiharas and Palas
+Dialogue: 0,0:00:53.08,0:00:54.71,Narrator,,0,0,0,,{\pos(526,1575)}competing for Kannauj,
+Dialogue: 0,0:00:54.71,0:00:57.56,Narrator,,0,0,0,,{\pos(526,1575)}while control of strategic\NMalwa was also crucial.
+Dialogue: 0,0:00:57.56,0:00:59.52,Narrator,,0,0,0,,{\pos(526,1575)}Local rulers of Kannauj mattered too;
+Dialogue: 0,0:00:59.52,0:01:01.95,Narrator,,0,0,0,,{\pos(526,1575)}it was not one continuous\Nthree-sided war.
+Dialogue: 0,0:01:01.95,0:01:03.95,Narrator,,0,0,0,,{\pos(526,1575)}In the south, the\NRashtrakutas fought the
+Dialogue: 0,0:01:03.95,0:01:05.53,Narrator,,0,0,0,,{\pos(526,1575)}Eastern Chalukyas of Vengi,
+Dialogue: 0,0:01:05.53,0:01:08.02,Narrator,,0,0,0,,{\pos(526,1575)}the Western Gangas and the Pallavas.
+Dialogue: 0,0:01:08.02,0:01:09.41,Narrator,,0,0,0,,{\pos(526,1575)}Under Govinda the Third,
+Dialogue: 0,0:01:09.41,0:01:10.58,Narrator,,0,0,0,,{\pos(526,1575)}their sphere of power reached
+Dialogue: 0,0:01:10.58,0:01:11.67,Narrator,,0,0,0,,{\pos(526,1575)}from the northern plains
+Dialogue: 0,0:01:11.67,0:01:14.06,Narrator,,0,0,0,,{\pos(526,1575)}through Malwa and\NGujarat to the deep south,
+Dialogue: 0,0:01:14.06,0:01:16.43,Narrator,,0,0,0,,{\pos(526,1575)}though not every region\Nwas directly annexed.
+Dialogue: 0,0:01:16.43,0:01:18.79,Narrator,,0,0,0,,{\pos(526,1575)}Then came Amoghavarsha the First.
+Dialogue: 0,0:01:18.79,0:01:20.59,Narrator,,0,0,0,,{\pos(526,1575)}Ruling for more than six decades,
+Dialogue: 0,0:01:20.59,0:01:21.93,Narrator,,0,0,0,,{\pos(526,1575)}he made Manyakheta,
+Dialogue: 0,0:01:21.93,0:01:23.79,Narrator,,0,0,0,,{\pos(526,1575)}modern Malkhed, his capital.
+Dialogue: 0,0:01:23.79,0:01:25.44,Narrator,,0,0,0,,{\pos(526,1575)}He preferred diplomacy when possible
+Dialogue: 0,0:01:25.44,0:01:26.71,Narrator,,0,0,0,,{\pos(526,1575)}and patronised Jain,
+Dialogue: 0,0:01:26.71,0:01:28.68,Narrator,,0,0,0,,{\pos(526,1575)}Hindu and Buddhist traditions.
+Dialogue: 0,0:01:28.68,0:01:30.08,Narrator,,0,0,0,,{\pos(526,1575)}His court helped Kannada and
+Dialogue: 0,0:01:30.08,0:01:31.59,Narrator,,0,0,0,,{\pos(526,1575)}Sanskrit learning flourish.
+Dialogue: 0,0:01:31.59,0:01:34.89,Narrator,,0,0,0,,{\pos(526,1575)}His Kavirajamarga became a\Nlandmark of Kannada poetics;
+Dialogue: 0,0:01:34.89,0:01:37.19,Narrator,,0,0,0,,{\pos(526,1575)}Mahaviracharya’s Ganitasarasangraha
+Dialogue: 0,0:01:37.19,0:01:38.59,Narrator,,0,0,0,,{\pos(526,1575)}advanced mathematics.
+Dialogue: 0,0:01:38.59,0:01:40.54,Narrator,,0,0,0,,{\pos(526,1575)}Jain authors such as Jinasena,
+Dialogue: 0,0:01:40.54,0:01:42.60,Narrator,,0,0,0,,{\pos(526,1575)}and poets including Pampa and Ponna
+Dialogue: 0,0:01:42.60,0:01:44.34,Narrator,,0,0,0,,{\pos(526,1575)}in Rashtrakuta-affiliated courts,
+Dialogue: 0,0:01:44.34,0:01:45.62,Narrator,,0,0,0,,{\pos(526,1575)}enriched the age.
+Dialogue: 0,0:01:45.62,0:01:46.87,Narrator,,0,0,0,,{\pos(526,1575)}Agriculture and land revenue
+Dialogue: 0,0:01:46.87,0:01:48.30,Narrator,,0,0,0,,{\pos(526,1575)}sustained the empire.
+Dialogue: 0,0:01:48.30,0:01:50.04,Narrator,,0,0,0,,{\pos(526,1575)}Merchant guilds\Nconnected inland towns
+Dialogue: 0,0:01:50.04,0:01:51.37,Narrator,,0,0,0,,{\pos(526,1575)}with western ports.
+Dialogue: 0,0:01:51.37,0:01:52.94,Narrator,,0,0,0,,{\pos(526,1575)}Cotton and silk textiles,
+Dialogue: 0,0:01:52.94,0:01:54.18,Narrator,,0,0,0,,{\pos(526,1575)}jewellery and ivory
+Dialogue: 0,0:01:54.18,0:01:55.66,Narrator,,0,0,0,,{\pos(526,1575)}moved through overseas trade,
+Dialogue: 0,0:01:55.66,0:01:57.55,Narrator,,0,0,0,,{\pos(526,1575)}while Arabian horses were imported.
+Dialogue: 0,0:01:57.55,0:01:59.51,Narrator,,0,0,0,,{\pos(526,1575)}Agricultural villages\Nsupplied the revenue
+Dialogue: 0,0:01:59.51,0:02:02.04,Narrator,,0,0,0,,{\pos(526,1575)}supporting the empire's\Ncities and institutions.
+Dialogue: 0,0:02:02.04,0:02:03.58,Narrator,,0,0,0,,{\pos(526,1575)}The Arab traveller Sulaiman
+Dialogue: 0,0:02:03.58,0:02:04.81,Narrator,,0,0,0,,{\pos(526,1575)}described the Rashtrakuta ruler
+Dialogue: 0,0:02:04.81,0:02:06.95,Narrator,,0,0,0,,{\pos(526,1575)}among the great powers of his age.
+Dialogue: 0,0:02:06.95,0:02:08.12,Narrator,,0,0,0,,{\pos(526,1575)}In 916,
+Dialogue: 0,0:02:08.12,0:02:10.12,Narrator,,0,0,0,,{\pos(526,1575)}Indra the Third captured Kannauj,
+Dialogue: 0,0:02:10.12,0:02:11.67,Narrator,,0,0,0,,{\pos(526,1575)}reviving northern ambitions.
+Dialogue: 0,0:02:11.67,0:02:13.01,Narrator,,0,0,0,,{\pos(526,1575)}Then Krishna the Third
+Dialogue: 0,0:02:13.01,0:02:15.05,Narrator,,0,0,0,,{\pos(526,1575)}became the last great emperor.
+Dialogue: 0,0:02:15.05,0:02:16.33,Narrator,,0,0,0,,{\pos(526,1575)}In 949,
+Dialogue: 0,0:02:16.33,0:02:17.96,Narrator,,0,0,0,,{\pos(526,1575)}with Western Ganga allies,
+Dialogue: 0,0:02:17.96,0:02:20.23,Narrator,,0,0,0,,{\pos(526,1575)}he defeated the Cholas at Takkolam.
+Dialogue: 0,0:02:20.23,0:02:22.85,Narrator,,0,0,0,,{\pos(526,1575)}The Chola crown prince\NRajaditya was killed,
+Dialogue: 0,0:02:22.85,0:02:24.07,Narrator,,0,0,0,,{\pos(526,1575)}and Rashtrakuta authority
+Dialogue: 0,0:02:24.07,0:02:26.11,Narrator,,0,0,0,,{\pos(526,1575)}spread across northern Tamil country,
+Dialogue: 0,0:02:26.11,0:02:27.95,Narrator,,0,0,0,,{\pos(526,1575)}reaching towards Kanchi and,
+Dialogue: 0,0:02:27.95,0:02:29.17,Narrator,,0,0,0,,{\pos(526,1575)}according to royal claims,
+Dialogue: 0,0:02:29.17,0:02:30.74,Narrator,,0,0,0,,{\pos(526,1575)}as far as Rameswaram.
+Dialogue: 0,0:02:30.74,0:02:33.76,Narrator,,0,0,0,,{\pos(526,1575)}But expansion could\Nnot guarantee stability.
+Dialogue: 0,0:02:33.76,0:02:36.43,Narrator,,0,0,0,,{\pos(526,1575)}After Krishna’s death, rivals advanced.
+Dialogue: 0,0:02:36.43,0:02:37.73,Narrator,,0,0,0,,{\pos(526,1575)}In 972,
+Dialogue: 0,0:02:37.73,0:02:40.46,Narrator,,0,0,0,,{\pos(526,1575)}Paramara ruler Siyaka\Nsacked Manyakheta.
+Dialogue: 0,0:02:40.46,0:02:41.81,Narrator,,0,0,0,,{\pos(526,1575)}In 973,
+Dialogue: 0,0:02:41.81,0:02:42.99,Narrator,,0,0,0,,{\pos(526,1575)}Tailapa the Second
+Dialogue: 0,0:02:42.99,0:02:44.54,Narrator,,0,0,0,,{\pos(526,1575)}overthrew Karka the Second
+Dialogue: 0,0:02:44.54,0:02:47.14,Narrator,,0,0,0,,{\pos(526,1575)}and founded the Western\NChalukya power of Kalyani.
+Dialogue: 0,0:02:48.02,0:02:50.19,Narrator,,0,0,0,,{\pos(526,1575)}The Rashtrakuta empire had fallen,
+Dialogue: 0,0:02:50.19,0:02:51.40,Narrator,,0,0,0,,{\pos(526,1575)}but its legacy endured
+Dialogue: 0,0:02:51.40,0:02:53.01,Narrator,,0,0,0,,{\pos(526,1575)}in Ellora’s Kailasa,
+Dialogue: 0,0:02:53.01,0:02:54.11,Narrator,,0,0,0,,{\pos(526,1575)}Jain monuments,
+Dialogue: 0,0:02:54.11,0:02:55.21,Narrator,,0,0,0,,{\pos(526,1575)}Kannada literature,
+Dialogue: 0,0:02:55.21,0:02:56.68,Narrator,,0,0,0,,{\pos(526,1575)}mathematics, trade
+Dialogue: 0,0:02:56.68,0:02:58.80,Narrator,,0,0,0,,{\pos(526,1575)}and the political history of the Deccan.

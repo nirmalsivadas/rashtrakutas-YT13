@@ -1,0 +1,36 @@
+{
+  "geo/relief.tif": {
+    "sha256": "3a529b5a299a963e4735e98a04a31e082e1001f9f22c72e10fd07125d5aca6b3",
+    "parts": [
+      "relief.tif.01",
+      "relief.tif.02",
+      "relief.tif.03"
+    ]
+  },
+  "audio/Narration.wav": {
+    "sha256": "4de632ec7e4f787ee088b00a673d00b7f30f4d0344d2a79737059e44933c42a9",
+    "parts": [
+      "Narration.wav.01",
+      "Narration.wav.02",
+      "Narration.wav.03"
+    ]
+  },
+  "audio/foley.wav": {
+    "sha256": "e87041a117f3b9bcdda17bdeaa00b9eb80965add6316c50ec395a5eac84ca896",
+    "parts": [
+      "foley.wav.01",
+      "foley.wav.02",
+      "foley.wav.03"
+    ]
+  },
+  "audio/original_score.wav": {
+    "sha256": "71a4dfefcb9c60d5a786b94c378c4afd23e0e9db82ef54a67d33605398a5c550",
+    "parts": [
+      "original_score.wav.01",
+      "original_score.wav.02",
+      "original_score.wav.03",
+      "original_score.wav.04",
+      "original_score.wav.05"
+    ]
+  }
+}

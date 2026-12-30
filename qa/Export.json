@@ -1,0 +1,51 @@
+{
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "nb_frames": "10728",
+    "duration": "178.800000",
+    "codec_name": "h264",
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "60/1",
+    "avg_frame_rate": "60/1",
+    "color_space": "bt709"
+  },
+  "audio": {
+    "duration": "178.800000",
+    "codec_name": "aac",
+    "sample_rate": "44100",
+    "channels": 2,
+    "bit_rate": "255966"
+  },
+  "duration": "178.800000",
+  "fast_start": true,
+  "cues": 99,
+  "narration_tokens": 431,
+  "text_equal": true,
+  "caption_lines": 2,
+  "smallest_caption": 52,
+  "contiguous": true,
+  "sync": [
+    {
+      "start_sec": 1,
+      "lag_ms": 0.0,
+      "correlation": 0.97142
+    },
+    {
+      "start_sec": 86,
+      "lag_ms": 0.0,
+      "correlation": 0.9305
+    },
+    {
+      "start_sec": 173,
+      "lag_ms": 0.0,
+      "correlation": 0.99547
+    }
+  ],
+  "loudness": "Integrated loudness:\r\n    I:         -16.1 LUFS\r\n    Threshold: -26.2 LUFS\r\n\r\n  Loudness range:\r\n    LRA:         2.5 LU\r\n    Threshold: -36.2 LUFS\r\n    LRA low:   -17.2 LUFS\r\n    LRA high:  -14.7 LUFS\r\n\r\n  True peak:\r\n    Peak:       -3.2 dBFS\r\n[out#0/null @ 00000269ba674140] video:0KiB audio:30801KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\r\nsize=N/A time=00:02:58.80 bitrate=N/A speed=  47x elapsed=0:00:03.80",
+  "frames_decoded": 10728,
+  "distinct_checksums": 10728,
+  "holds": [
+    "[Parsed_blackdetect_0 @ 00000189de072bc0] black_start:178.65 black_end:178.783333 black_duration:0.133333"
+  ]
+}

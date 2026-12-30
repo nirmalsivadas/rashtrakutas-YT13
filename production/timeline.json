@@ -1,0 +1,1128 @@
+[
+  {
+    "id": "M02",
+    "start": 132,
+    "end": 288,
+    "date": "The Deccan  ·  753 CE",
+    "title": "A feudatory rises",
+    "note": "Gold spreads from the upper Deccan",
+    "leg": "Gold marks expanding Rashtrakuta authority",
+    "layers": [
+      "origin",
+      "rise"
+    ],
+    "cam": [
+      76.35,
+      18.7,
+      12.55
+    ],
+    "labels": [
+      "Ellora",
+      "Badami",
+      "Malkhed"
+    ],
+    "areas": [
+      [
+        "MAHARASHTRA",
+        [
+          76.6,
+          19.04
+        ]
+      ],
+      [
+        "Konkan",
+        [
+          73,
+          17.26
+        ]
+      ],
+      [
+        "Malwa",
+        [
+          76,
+          23.1
+        ]
+      ],
+      [
+        "CHALUKYAS",
+        [
+          76.12,
+          15
+        ]
+      ]
+    ],
+    "routes": [],
+    "battle": null,
+    "anchor": 10,
+    "painting": false,
+    "focus": [
+      0.5,
+      0.32
+    ],
+    "zoom": 0.082,
+    "legend": "B Badami Chalukyas|b Rashtrakutas",
+    "length": 156,
+    "number": 2
+  },
+  {
+    "id": "M04",
+    "start": 415,
+    "end": 528,
+    "date": "c. 753–774 CE",
+    "title": "The Chalukyas fall",
+    "note": "Krishna I consolidates the south",
+    "leg": "Stripes in the northwest mark frontier lordship",
+    "layers": [
+      "rise",
+      "united"
+    ],
+    "cam": [
+      76.65,
+      18.45,
+      11.8
+    ],
+    "labels": [
+      "Badami",
+      "Ellora",
+      "Malkhed",
+      "Bharuch"
+    ],
+    "areas": [
+      [
+        "DECCAN",
+        [
+          76.4,
+          18.2
+        ]
+      ],
+      [
+        "Gujarat",
+        [
+          73.4,
+          22.4
+        ]
+      ],
+      [
+        "Konkan",
+        [
+          72.85,
+          17.7
+        ]
+      ],
+      [
+        "Godavari",
+        [
+          79,
+          18.8
+        ]
+      ]
+    ],
+    "routes": [],
+    "battle": null,
+    "anchor": 36,
+    "painting": false,
+    "focus": [
+      0.5,
+      0.32
+    ],
+    "zoom": 0.082,
+    "legend": "c Rashtrakutas|B Badami Chalukyas",
+    "length": 113,
+    "number": 4
+  },
+  {
+    "id": "M06",
+    "start": 874,
+    "end": 1018,
+    "date": "Late 8th century",
+    "title": "Beyond the Narmada",
+    "note": "Dhruva drives Vatsaraja back",
+    "leg": "Arrows trace the general direction of advance",
+    "layers": [
+      "dhruva"
+    ],
+    "cam": [
+      80.95,
+      21.79,
+      21.5
+    ],
+    "labels": [
+      "Kannauj",
+      "Ujjain",
+      "Malkhed",
+      "Pataliputra"
+    ],
+    "areas": [
+      [
+        "PRATIHARAS",
+        [
+          74.9,
+          26.0
+        ]
+      ],
+      [
+        "PALAS",
+        [
+          87.5,
+          24.3
+        ]
+      ],
+      [
+        "MALWA",
+        [
+          76.2,
+          22.47
+        ]
+      ],
+      [
+        "Narmada",
+        [
+          76.9,
+          21.65
+        ]
+      ],
+      [
+        "DECCAN",
+        [
+          76.1,
+          19.3
+        ]
+      ],
+      [
+        "Ganga",
+        [
+          83.5,
+          25.95
+        ]
+      ]
+    ],
+    "routes": [
+      "dhruva",
+      "withdraw"
+    ],
+    "battle": null,
+    "anchor": 56,
+    "painting": false,
+    "focus": [
+      0.5,
+      0.32
+    ],
+    "zoom": 0.082,
+    "legend": "d Rashtrakutas|P Pratiharas|D Palas",
+    "length": 144,
+    "number": 8
+  },
+  {
+    "id": "M07",
+    "start": 1121,
+    "end": 1268,
+    "date": "Early 9th century",
+    "title": "The road to Kannauj",
+    "note": "Dharmapala and Chakrayudha submit",
+    "leg": "Hatching shows temporary military reach",
+    "layers": [
+      "dhruva",
+      "peak"
+    ],
+    "cam": [
+      80.95,
+      21.79,
+      21.5
+    ],
+    "labels": [
+      "Kannauj",
+      "Malkhed",
+      "Ujjain"
+    ],
+    "areas": [
+      [
+        "Nagabhata II",
+        [
+          74.5,
+          26
+        ]
+      ],
+      [
+        "Dharmapala",
+        [
+          87.1,
+          24
+        ]
+      ],
+      [
+        "MALWA",
+        [
+          76.5,
+          22.4
+        ]
+      ],
+      [
+        "DECCAN",
+        [
+          76.25,
+          19.45
+        ]
+      ]
+    ],
+    "routes": [
+      "govinda"
+    ],
+    "battle": null,
+    "anchor": 75,
+    "painting": false,
+    "focus": [
+      0.5,
+      0.32
+    ],
+    "zoom": 0.082,
+    "legend": "e Rashtrakutas|P Pratiharas|D Palas",
+    "length": 147,
+    "number": 10
+  },
+  {
+    "id": "M10",
+    "start": 1428,
+    "end": 1588,
+    "date": "The Tripartite Struggle",
+    "title": "Who held Kannauj?",
+    "note": "Dharmapala backs Chakrayudha at Kannauj",
+    "leg": "Green shows the Pala sphere in the east",
+    "layers": [
+      "dhruva"
+    ],
+    "cam": [
+      80.45,
+      22.35,
+      22.45
+    ],
+    "labels": [
+      "Kannauj",
+      "Ujjain"
+    ],
+    "areas": [
+      [
+        "PRATIHARAS",
+        [
+          74.55,
+          25.65
+        ]
+      ],
+      [
+        "PALAS",
+        [
+          87.1,
+          23.85
+        ]
+      ],
+      [
+        "MALWA",
+        [
+          76.2,
+          22.49
+        ]
+      ],
+      [
+        "RASHTRAKUTAS",
+        [
+          76.9,
+          18.55
+        ]
+      ],
+      [
+        "Ganga",
+        [
+          84.6,
+          26.35
+        ]
+      ]
+    ],
+    "routes": [
+      "pala"
+    ],
+    "battle": null,
+    "anchor": 110,
+    "painting": false,
+    "focus": [
+      0.5,
+      0.32
+    ],
+    "zoom": 0.082,
+    "legend": "d Rashtrakutas|P Pratiharas|D Palas",
+    "length": 160,
+    "number": 12
+  },
+  {
+    "id": "M11",
+    "start": 1588,
+    "end": 1727,
+    "date": "The Tripartite Struggle",
+    "title": "Who held Kannauj?",
+    "note": "Pratihara power spreads across the north",
+    "leg": "Rust marks the expanding Pratihara domain",
+    "layers": [
+      "dhruva",
+      "court"
+    ],
+    "cam": [
+      80.45,
+      22.35,
+      22.45
+    ],
+    "labels": [
+      "Kannauj",
+      "Ujjain"
+    ],
+    "areas": [
+      [
+        "PRATIHARAS",
+        [
+          74.55,
+          25.65
+        ]
+      ],
+      [
+        "PALAS",
+        [
+          87.1,
+          23.85
+        ]
+      ],
+      [
+        "MALWA",
+        [
+          76.2,
+          22.49
+        ]
+      ],
+      [
+        "RASHTRAKUTAS",
+        [
+          76.9,
+          18.55
+        ]
+      ],
+      [
+        "Ganga",
+        [
+          84.6,
+          26.35
+        ]
+      ]
+    ],
+    "routes": [
+      "pala",
+      "recover"
+    ],
+    "battle": null,
+    "anchor": 123,
+    "painting": false,
+    "focus": [
+      0.5,
+      0.32
+    ],
+    "zoom": 0.082,
+    "legend": "d Rashtrakutas|P Pratiharas|D Palas",
+    "length": 139,
+    "number": 13
+  },
+  {
+    "id": "M12",
+    "start": 1858,
+    "end": 2041,
+    "date": "Govinda III  ·  c. 805 CE",
+    "title": "The southern rivals",
+    "note": "Separate campaigns  ·  Schematic routes",
+    "leg": "The arrows represent separate campaigns",
+    "layers": [
+      "peak"
+    ],
+    "cam": [
+      77.89,
+      14.12,
+      14.65
+    ],
+    "labels": [
+      "Vengi",
+      "Talakad",
+      "Kanchi",
+      "Madurai",
+      "Malkhed"
+    ],
+    "areas": [
+      [
+        "GANGAS",
+        [
+          76,
+          13.35
+        ]
+      ],
+      [
+        "PALLAVAS",
+        [
+          79.4,
+          11.88
+        ]
+      ],
+      [
+        "PANDYAS",
+        [
+          78,
+          9.1
+        ]
+      ],
+      [
+        "Kerala",
+        [
+          75.9,
+          10.5
+        ]
+      ],
+      [
+        "Krishna",
+        [
+          79,
+          16.15
+        ]
+      ]
+    ],
+    "routes": [
+      "vengi",
+      "ganga",
+      "pallava"
+    ],
+    "battle": null,
+    "anchor": 144,
+    "painting": false,
+    "focus": [
+      0.5,
+      0.32
+    ],
+    "zoom": 0.082,
+    "legend": "v Vengi|y Gangas|p Pallavas",
+    "length": 183,
+    "number": 15
+  },
+  {
+    "id": "M13",
+    "start": 2041,
+    "end": 2293,
+    "date": "The age of Govinda III",
+    "title": "The reach of power",
+    "note": "Hatching shows the reach of separate campaigns",
+    "leg": "Gold is the core. Hatching shows wider reach.",
+    "layers": [
+      "dhruva",
+      "peak"
+    ],
+    "cam": [
+      78.75,
+      19.4,
+      23.22
+    ],
+    "labels": [
+      "Kannauj",
+      "Malkhed",
+      "Kanchi",
+      "Vengi"
+    ],
+    "areas": [
+      [
+        "Gujarat",
+        [
+          72.5,
+          22
+        ]
+      ],
+      [
+        "MALWA",
+        [
+          75.7,
+          23.5
+        ]
+      ],
+      [
+        "RASHTRAKUTAS",
+        [
+          76.7,
+          18.9
+        ]
+      ],
+      [
+        "PALAS",
+        [
+          86.5,
+          24.9
+        ]
+      ],
+      [
+        "Kaveri",
+        [
+          78.75,
+          11.1
+        ]
+      ],
+      [
+        "Tungabhadra",
+        [
+          76.45,
+          15.4
+        ]
+      ],
+      [
+        "Arabian Sea",
+        [
+          71.1,
+          15.2
+        ]
+      ]
+    ],
+    "routes": [
+      "govinda",
+      "pallava"
+    ],
+    "battle": null,
+    "anchor": 161,
+    "painting": false,
+    "focus": [
+      0.5,
+      0.32
+    ],
+    "zoom": 0.082,
+    "legend": "e Deccan core|P Pratiharas|D Palas",
+    "length": 252,
+    "number": 16
+  },
+  {
+    "id": "M14",
+    "start": 2418,
+    "end": 2532,
+    "date": "The western Deccan",
+    "title": "Manyakheta",
+    "note": "The imperial capital at modern Malkhed",
+    "leg": "Manyakheta is modern Malkhed",
+    "layers": [
+      "recovery",
+      "court"
+    ],
+    "cam": [
+      76.65,
+      18.45,
+      11.8
+    ],
+    "labels": [
+      "Manyakheta",
+      "Ellora",
+      "Pattadakal",
+      "Sanjan"
+    ],
+    "areas": [
+      [
+        "Maharashtra",
+        [
+          76.5,
+          19.3
+        ]
+      ],
+      [
+        "Northern Karnataka",
+        [
+          76.8,
+          15.4
+        ]
+      ],
+      [
+        "Konkan",
+        [
+          73,
+          18.1
+        ]
+      ],
+      [
+        "DECCAN",
+        [
+          78,
+          20.7
+        ]
+      ]
+    ],
+    "routes": [],
+    "battle": null,
+    "anchor": 189,
+    "painting": false,
+    "focus": [
+      0.5,
+      0.32
+    ],
+    "zoom": 0.082,
+    "legend": "f Rashtrakutas|v Vengi|y Gangas",
+    "length": 114,
+    "number": 18
+  },
+  {
+    "id": "M19",
+    "start": 3145,
+    "end": 3301,
+    "date": "Western Deccan  ·  9th–10th centuries",
+    "title": "Fields and markets",
+    "note": "Inland trade routes to the Konkan",
+    "leg": "Ochre dots trace inland commerce",
+    "layers": [
+      "letters"
+    ],
+    "cam": [
+      76.48,
+      17.91,
+      10.8
+    ],
+    "labels": [
+      "Manyakheta",
+      "Paithan",
+      "Sanjan",
+      "Chinchani",
+      "Pattadakal"
+    ],
+    "areas": [
+      [
+        "Konkan",
+        [
+          73,
+          18.4
+        ]
+      ],
+      [
+        "Krishna",
+        [
+          78.35,
+          16.25
+        ]
+      ],
+      [
+        "Western Ghats",
+        [
+          74.3,
+          15.5
+        ]
+      ]
+    ],
+    "routes": [
+      "grain",
+      "inland",
+      "port"
+    ],
+    "battle": null,
+    "anchor": 256,
+    "painting": false,
+    "focus": [
+      0.5,
+      0.32
+    ],
+    "zoom": 0.082,
+    "legend": "g Rashtrakutas|v Vengi",
+    "length": 156,
+    "number": 23
+  },
+  {
+    "id": "M20",
+    "start": 3416,
+    "end": 3531,
+    "date": "Overseas trade",
+    "title": "The Arabian Sea",
+    "note": "Trading connections with Arabia and the Gulf",
+    "leg": "Sea lanes show broad trading connections",
+    "layers": [
+      "ocean"
+    ],
+    "cam": [
+      65,
+      22.3,
+      33.8
+    ],
+    "labels": [
+      "Sanjan",
+      "Siraf",
+      "Sohar",
+      "Bharuch"
+    ],
+    "areas": [
+      [
+        "Arabian Sea",
+        [
+          65,
+          16
+        ]
+      ],
+      [
+        "Persian Gulf",
+        [
+          52.25,
+          26.8
+        ]
+      ],
+      [
+        "OMAN",
+        [
+          56,
+          21
+        ]
+      ],
+      [
+        "GUJARAT",
+        [
+          72,
+          23
+        ]
+      ],
+      [
+        "DECCAN",
+        [
+          76.5,
+          18.3
+        ]
+      ]
+    ],
+    "routes": [
+      "west",
+      "gulf"
+    ],
+    "battle": null,
+    "anchor": 271,
+    "painting": false,
+    "focus": [
+      0.5,
+      0.32
+    ],
+    "zoom": 0.082,
+    "legend": "g Rashtrakutas|U Pratiharas",
+    "length": 115,
+    "number": 25
+  },
+  {
+    "id": "M23",
+    "start": 3797,
+    "end": 3955,
+    "date": "Indra III  ·  c. 916 CE",
+    "title": "Indra III marches north",
+    "note": "Kannauj is the Pratihara capital",
+    "leg": "The occupation is temporary",
+    "layers": [
+      "indra",
+      "capture"
+    ],
+    "cam": [
+      78.65,
+      22.33,
+      16.35
+    ],
+    "labels": [
+      "Manyakheta",
+      "Ujjain",
+      "Kannauj"
+    ],
+    "areas": [
+      [
+        "PRATIHARAS",
+        [
+          75.2,
+          26.3
+        ]
+      ],
+      [
+        "MALWA",
+        [
+          76.4,
+          23.55
+        ]
+      ],
+      [
+        "DECCAN",
+        [
+          76.6,
+          19.4
+        ]
+      ],
+      [
+        "Ganga",
+        [
+          83.8,
+          25.85
+        ]
+      ]
+    ],
+    "routes": [
+      "indra"
+    ],
+    "battle": [
+      "Kannauj",
+      3.533333333333333
+    ],
+    "anchor": 313,
+    "painting": false,
+    "focus": [
+      0.5,
+      0.32
+    ],
+    "zoom": 0.082,
+    "legend": "g Rashtrakutas|V Pratiharas",
+    "length": 158,
+    "number": 28
+  },
+  {
+    "id": "M25",
+    "start": 4052,
+    "end": 4207,
+    "date": "Tondaimandalam  ·  949 CE",
+    "title": "Takkolam",
+    "note": "Butuga II joins Krishna III  ·  Schematic approach",
+    "leg": "The markers show the opposing sides schematically",
+    "layers": [
+      "field"
+    ],
+    "cam": [
+      79.585,
+      13.0,
+      3.34
+    ],
+    "labels": [
+      "Takkolam",
+      "Kanchi",
+      "Melpadi"
+    ],
+    "areas": [
+      [
+        "Krishna III",
+        [
+          78.99,
+          14.22
+        ]
+      ],
+      [
+        "Butuga II",
+        [
+          78.6,
+          12.61
+        ]
+      ],
+      [
+        "Rajaditya",
+        [
+          79.89,
+          12.02
+        ]
+      ],
+      [
+        "Palar",
+        [
+          79.48,
+          12.69
+        ]
+      ]
+    ],
+    "routes": [
+      "strike",
+      "ally",
+      "chola"
+    ],
+    "battle": [
+      "Takkolam",
+      4.333333333333333
+    ],
+    "anchor": 332,
+    "painting": false,
+    "focus": [
+      0.5,
+      0.32
+    ],
+    "zoom": 0.082,
+    "legend": "h Rashtrakutas|x Ganga allies|o Cholas",
+    "length": 155,
+    "number": 30
+  },
+  {
+    "id": "M26",
+    "start": 4310,
+    "end": 4522,
+    "date": "After Takkolam  ·  949 CE",
+    "title": "The southern limit",
+    "note": "Krishna III takes northern Tamil territory",
+    "leg": "Crosshatching marks the captured region",
+    "layers": [
+      "allies",
+      "high"
+    ],
+    "cam": [
+      78.26,
+      12.68,
+      11.44
+    ],
+    "labels": [
+      "Kanchi",
+      "Rameswaram",
+      "Takkolam",
+      "Thanjavur",
+      "Talakad"
+    ],
+    "areas": [
+      [
+        "TONDAIMANDALAM",
+        [
+          79.5,
+          14.1
+        ]
+      ],
+      [
+        "CHOLAS",
+        [
+          79.26,
+          11.62
+        ]
+      ],
+      [
+        "GANGAS",
+        [
+          76.4,
+          13.26
+        ]
+      ],
+      [
+        "DECCAN",
+        [
+          76.74,
+          15.7
+        ]
+      ]
+    ],
+    "routes": [],
+    "battle": null,
+    "anchor": 351,
+    "painting": false,
+    "focus": [
+      0.5,
+      0.32
+    ],
+    "zoom": 0.082,
+    "legend": "h Rashtrakutas|x Gangas|o Cholas",
+    "length": 212,
+    "number": 32
+  },
+  {
+    "id": "M29",
+    "start": 4735,
+    "end": 4854,
+    "date": "Malwa to the Deccan  ·  c. 972 CE",
+    "title": "Manyakheta falls",
+    "note": "Siyaka II sacks Khottiga’s capital",
+    "leg": "The ring marks the sack of the capital",
+    "layers": [
+      "loss",
+      "sack"
+    ],
+    "cam": [
+      76.47,
+      19.35,
+      11.05
+    ],
+    "labels": [
+      "Manyakheta",
+      "Dhar",
+      "Ellora"
+    ],
+    "areas": [
+      [
+        "MALWA",
+        [
+          75.6,
+          23.6
+        ]
+      ],
+      [
+        "Narmada",
+        [
+          76.7,
+          22
+        ]
+      ],
+      [
+        "Northern Karnataka",
+        [
+          75.16,
+          16.71
+        ]
+      ]
+    ],
+    "routes": [
+      "raid"
+    ],
+    "battle": [
+      "Manyakheta",
+      1.8666666666666667
+    ],
+    "anchor": 382,
+    "painting": false,
+    "focus": [
+      0.5,
+      0.32
+    ],
+    "zoom": 0.082,
+    "legend": "r Paramaras|j Rashtrakutas",
+    "length": 119,
+    "number": 35
+  },
+  {
+    "id": "M30",
+    "start": 4961,
+    "end": 5106,
+    "date": "The Deccan  ·  973 CE",
+    "title": "Western Chalukyas",
+    "note": "Kalyani becomes the capital in the 11th century",
+    "leg": "Teal marks the Western Chalukya takeover",
+    "layers": [
+      "sack",
+      "transfer"
+    ],
+    "cam": [
+      76.51,
+      17.5,
+      8.5
+    ],
+    "labels": [
+      "Manyakheta",
+      "Kalyani",
+      "Pattadakal"
+    ],
+    "areas": [
+      [
+        "DECCAN",
+        [
+          76.22,
+          19.22
+        ]
+      ],
+      [
+        "Krishna",
+        [
+          78.01,
+          16.3
+        ]
+      ],
+      [
+        "Northern Karnataka",
+        [
+          76.42,
+          15.22
+        ]
+      ]
+    ],
+    "routes": [],
+    "battle": null,
+    "anchor": 389,
+    "painting": false,
+    "focus": [
+      0.5,
+      0.32
+    ],
+    "zoom": 0.082,
+    "legend": "j Rashtrakutas|u Western Chalukyas",
+    "length": 145,
+    "number": 37
+  }
+]
